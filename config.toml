@@ -1,0 +1,74 @@
+baseURL="/"
+languageCode = "en-us"
+title = "Nafeem Haque"
+theme = "hugo-ink"
+paginate = 5
+
+copyright = "haquenafeem.github.io"
+
+pygmentsstyle = "vs"
+pygmentscodefences = true
+pygmentscodefencesguesssyntax = true
+
+googleAnalytics = ""
+disqusShortname = ""
+
+[params]
+	subtitle = "Software Engineer"
+
+	# Optional 64x64 avatar image.
+	avatar = "/profilepic.jpg"
+
+	# Content types to disable Disqus on.
+	disableDisqusTypes = ["page"]
+	
+	featherIconsCDN = true
+
+	mode = "auto" # "dark" or "auto"
+	# customCSS = "css/custom.css"  # Custom CSS applied to default styles.
+	# customDarkCSS = "css/custom-dark.css"  # Custom styles applied to dark mode css.
+	# customJS = ["js/custom.js", "js/custom1.js"]  # Custom JS scripts.
+
+# Nav.
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+name = "All posts"
+url = "/posts"
+weight = 2
+
+[[menu.main]]
+name = "About"
+url = "/about"
+weight = 3
+
+[[menu.main]]
+name = "Tags"
+url = "/tags"
+weight = 4
+
+[[menu.main]]
+name = "Projects"
+url = "/projects"
+weight = 5
+
+[[params.social]]
+name = "Mail"
+icon = "mail"
+url = "mailto:haquenafeem@gmail.com"
+
+[[params.social]]
+name = "Github"
+icon = "github"
+url = "https://github.com/haquenafeem"
+
+[[params.social]]
+name = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/nafeem-haque/"
+
+[taxonomies]
+   tag = "tags"
